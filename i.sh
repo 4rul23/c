@@ -18,4 +18,4 @@ else
   fi
 fi
 
-"$POWERSHELL_EXE" -NoLogo -ExecutionPolicy Bypass -File "$SCRIPT_DIR/install-snippet.ps1" "$@"
+"$POWERSHELL_EXE" -NoLogo -ExecutionPolicy Bypass -File "$SCRIPT_DIR/i.ps1" "$@"
